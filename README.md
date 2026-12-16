@@ -174,16 +174,12 @@ _(Beri tanda ✔ pada kolom Status setelah pengujian.)_
 
 | Keterangan | Gambar |
 |---|---|
-| Struktur direktori | ![Struktur direktori](docs/screenshots/01-struktur-direktori.png) |
-| Struktur tabel `users` | ![Struktur tabel](docs/screenshots/02-struktur-tabel-users.png) |
-| Halaman registrasi | ![Registrasi](docs/screenshots/03-registrasi.png) |
-| Hash password di database | ![Hash password](docs/screenshots/04-hash-password.png) |
-| Halaman login | ![Login](docs/screenshots/05-login.png) |
-| Dashboard setelah login | ![Dashboard](docs/screenshots/06-dashboard.png) |
-| Logout | ![Logout](docs/screenshots/07-logout.png) |
-| Akses dashboard tanpa login | ![Tanpa login](docs/screenshots/08-akses-tanpa-login.png) |
-| User biasa ke `/admin/kelola` (403) | ![403](docs/screenshots/09-role-403.png) |
-| Admin ke `/admin/kelola` | ![Admin](docs/screenshots/10-role-admin.png) |
+| Struktur direktori | ![Struktur direktori](docs/screenshots/strukturdirektori.png) |
+| Halaman registrasi | ![Registrasi](docs/screenshots/registrasi.png) |
+| Hash password di database | ![Hash password](docs/screenshots/hashpassword.png) |
+| Halaman login | ![Login](docs/screenshots/halamanlogin.png) |
+| Dashboard setelah login | ![Dashboard](docs/screenshots/loginberhasil.png) |
+| User biasa ke `/admin/kelola` (403) | ![403](docs/screenshots/403.png) |
 
 ---
 
