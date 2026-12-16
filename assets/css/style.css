@@ -1,0 +1,81 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    color: #2d3436;
+}
+
+/* Header dan footer */
+header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 12px 24px;
+}
+header h1 { margin: 0; font-size: 1.4rem; }
+
+footer {
+    background: #2c3e50;
+    color: #cfd8dc;
+    padding: 4px 24px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Layout */
+.layout { display: flex; min-height: 70vh; }
+
+nav {
+    background: #ecf0f1;
+    width: 200px;
+    padding: 20px 16px;
+    border-right: 1px solid #dfe6e9;
+}
+nav a {
+    display: block;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    color: #2c3e50;
+    text-decoration: none;
+    border-radius: 4px;
+}
+nav a:hover { background: #3498db; color: #fff; }
+
+main {
+    flex: 1;
+    padding: 24px;
+    background: #fff;
+}
+main h2 { margin-top: 0; color: #2c3e50; }
+
+/* Link dan tombol */
+main a { color: #2980b9; }
+
+button {
+    background: #3498db;
+    color: #fff;
+    border: 0;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+button:hover { background: #2980b9; }
+
+td form button { background: #e74c3c; padding: 4px 10px; }
+td form button:hover { background: #c0392b; }
+
+/* Tabel */
+table { border-collapse: collapse; }
+
+table[border] { width: 100%; }
+table[border], table[border] th, table[border] td {
+    border: 1px solid #dfe6e9;
+}
+table th {
+    background: #2c3e50;
+    color: #fff;
+    text-align: left;
+}
+table td, table th { padding: 8px 12px;
