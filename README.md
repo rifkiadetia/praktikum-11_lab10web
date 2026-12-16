@@ -40,10 +40,11 @@ lab10_php_oop/
 │   ├── dashboard/             [BARU] index.php
 │   ├── profil/                [BARU] index.php
 │   └── admin/                 [BARU] kelola.php
-└── template/
-    ├── header.php
-    ├── sidebar.php            (menu dinamis sesuai status login)
-    └── footer.php
+|── template/
+|   ├── header.php
+|   ├── sidebar.php            (menu dinamis sesuai status login)
+|    └── footer.php
+|── screenshots/
 ```
 
 ---
