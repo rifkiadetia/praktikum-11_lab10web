@@ -175,12 +175,12 @@ _(Beri tanda ✔ pada kolom Status setelah pengujian.)_
 
 | Keterangan | Gambar |
 |---|---|
-| Struktur direktori | ![Struktur direktori](docs/screenshots/strukturdirektori.png) |
-| Halaman registrasi | ![Registrasi](docs/screenshots/registrasi.png) |
-| Hash password di database | ![Hash password](docs/screenshots/hashpassword.png) |
-| Halaman login | ![Login](docs/screenshots/halamanlogin.png) |
-| Dashboard setelah login | ![Dashboard](docs/screenshots/loginberhasil.png) |
-| User biasa ke `/admin/kelola` (403) | ![403](docs/screenshots/403.png) |
+| Struktur direktori | ![Struktur direktori](screenshots/strukturdirektori.png) |
+| Halaman registrasi | ![Registrasi](screenshots/registrasi.png) |
+| Hash password di database | ![Hash password](screenshots/hashpassword.png) |
+| Halaman login | ![Login](screenshots/halamanlogin.png) |
+| Dashboard setelah login | ![Dashboard](screenshots/loginberhasil.png) |
+| User biasa ke `/admin/kelola` (403) | ![403](screenshots/403.png) |
 
 ---
 
